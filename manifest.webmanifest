@@ -1,0 +1,16 @@
+{
+  "name": "문앞에뒀어요",
+  "short_name": "문앞에뒀어요",
+  "description": "우리 동네 진짜 매장에서 주문하는 기분만 내는 가짜 배달 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f7",
+  "theme_color": "#873ded",
+  "icons": [
+    { "src": "./img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
